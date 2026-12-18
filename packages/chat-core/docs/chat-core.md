@@ -67,7 +67,7 @@ Defines the environment of the API domains.
 </td></tr>
 <tr><td>
 
-[MessageSource\_2](./chat-core.messagesource_2.md)
+[MessageSource](./chat-core.messagesource.md)
 
 
 </td><td>
@@ -218,7 +218,7 @@ Integration details for the current conversation.
 </td></tr>
 <tr><td>
 
-[Message\_2](./chat-core.message_2.md)
+[Message](./chat-core.message.md)
 
 
 </td><td>

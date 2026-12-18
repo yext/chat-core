@@ -83,7 +83,7 @@ _(Optional)_ Integration details for the current conversation.
 
 </td><td>
 
-[Message](./chat-core.message_2.md)
+[Message](./chat-core.message.md)
 
 
 </td><td>

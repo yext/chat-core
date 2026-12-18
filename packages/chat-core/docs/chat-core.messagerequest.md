@@ -83,7 +83,7 @@ _(Optional)_ The id corresponds to the current conversation. This is generated b
 
 </td><td>
 
-[Message](./chat-core.message_2.md)<!-- -->\[\]
+[Message](./chat-core.message.md)<!-- -->\[\]
 
 
 </td><td>
